@@ -1,0 +1,9 @@
+---
+profiles:
+  default:
+    network: Testnet
+    private_key: "0x35caa9b50532ac2b73260b6d9d169dfcacf5452bc319e2f35c12974a558b85d5"
+    public_key: "0x9a284a6ad78ab8f65ecf4a3df0de1d224e404c84d33ab79a657ee9bdc7b7c448"
+    account: d8b68f881b4b181aeb2b40d05247ee213413125d06b7e5a582a000cbd9bfab6b
+    rest_url: "https://fullnode.testnet.aptoslabs.com"
+    faucet_url: "https://faucet.testnet.aptoslabs.com"
